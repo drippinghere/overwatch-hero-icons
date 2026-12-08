@@ -1,6 +1,6 @@
 # Overwatch Hero Icons
 * A collection of both 2d and 3d hero icons for use in personal and fan projects.
-* Includes all 54 heroes as of Season 5: A Grim Doctrine (2026-10-06).
+* Includes all 55 heroes as of Season 6: Chasing Shadows (2026-12-08), with the newest hero being Hudson.
 
 ## Legal / Disclaimer
 This repository is not affiliated with, endorsed, sponsored, or specifically approved by Blizzard Entertainment.
